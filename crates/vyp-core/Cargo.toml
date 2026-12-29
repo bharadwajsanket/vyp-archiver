@@ -1,0 +1,20 @@
+[package]
+name = "vyp-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+zeroize.workspace = true
+blake3.workspace = true
+getrandom.workspace = true
+base64.workspace = true
+qrcode.workspace = true
+zip.workspace = true
+vyp-format.workspace = true
+vyp-compression.workspace = true
+vyp-crypto.workspace = true
+
+[dev-dependencies]
+tempfile = "3.19"

@@ -1,18 +1,15 @@
-# Build artifacts and binaries
 *.o
 vypack
-
-# VYP Archiver macOS app bundle
-VYP\ Archiver.app/
-VYP_Archiver.app/
-
-# GUI build files
-gui/build/
-gui/CMakeLists.txt.user
-gui/*.user
-
-# macOS specific
+VYP Archiver.app
+gui/build
+target/
+apps/macos/.build/
+apps/android/.gradle/
+apps/android/.kotlin/
+apps/android/app/build/
+apps/android/local.properties
+release/VYP.app/
+release/*.dmg
+release/*.apk
+release/*.idsig
 .DS_Store
-
-# Temporary directory
-tmp/

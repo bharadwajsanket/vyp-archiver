@@ -1,0 +1,10 @@
+[package]
+name = "vyp-compression"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+zstd.workspace = true
+vyp-format.workspace = true
